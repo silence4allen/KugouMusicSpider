@@ -97,7 +97,7 @@ PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 FILES_STORE = os.path.join(PROJECT_DIR, 'download')  # 文件管道
 IMAGES_STORE = os.path.join(PROJECT_DIR, 'download')  # 图片管道
 
-MYSQL_HOST = '127.0.0.1'
-MYSQL_DBNAME = 'kugou_music'
-MYSQL_USER = 'root'
-MYSQL_PASSWORD = 'silence4allen'
+MYSQL_HOST = os.environ.get("MYSQL_HOST", "127.0.0.1")
+MYSQL_DBNAME = os.environ.get("MYSQL_DBNAME", "kugou")
+MYSQL_USER = os.environ.get("MYSQL_USER", "root")
+MYSQL_PASSWORD = os.environ.get("MYSQL_PASSWORD", "")
