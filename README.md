@@ -1,4 +1,4 @@
-# KugouMusicSpider
+# kugou-music-spider
 
 基于 Scrapy 的酷狗音乐爬虫学习示例。
 
@@ -6,7 +6,7 @@
 
 历史学习项目，主要代码来自 2021 年，已停止维护并归档。目标站点接口和依赖兼容性未经当前运行验证，不承诺开箱可用。
 
-相关版本：[KugouMusicSpiderRedis](https://github.com/silence4allen/KugouMusicSpiderRedis)。
+相关版本：[kugou-music-spider-redis](https://github.com/silence4allen/kugou-music-spider-redis)。
 
 ## 结构与配置
 
